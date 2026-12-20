@@ -150,7 +150,8 @@ final class Spoofer: ObservableObject {
         var s = Status(headline: label, detail: "")
         let stops = timeline.stops
         if let i = stops.firstIndex(where: { elapsed >= $0.start && elapsed < $0.end }) {
-            let left = Int((stops[i].end - elapsed) / 60)
+            let mins = Int((stops[i].end - elapsed) / 60)
+            let left = mins >= 60 ? "\(mins / 60) h \(mins % 60)" : "\(mins)"
             let next = i + 1 < stops.count ? " · next: \(stops[i + 1].name.replacingOccurrences(of: "At ", with: ""))" : ""
             s.detail = "Stop \(i + 1) of \(stops.count) · \(left) min left\(next)"
         } else if elapsed < timeline.duration {

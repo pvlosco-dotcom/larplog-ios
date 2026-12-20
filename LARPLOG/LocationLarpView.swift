@@ -12,12 +12,12 @@ struct LocationLarpView: View {
     @State private var dayOut = false
     @State private var dayStops: [Spot] = []
     @State private var travel: Travel = .instant
-    @State private var stayMinutes = 60
+    @State private var stayMinutes = 240
     @State private var search = ""
     @State private var collapsed = false
     @State private var showWarning = !UserDefaults.standard.bool(forKey: "snapWarningSeen")
 
-    private let stays = [(60, "1 hr"), (120, "2 hr"), (240, "4 hr"), (480, "8 hr")]
+    private let stays = [(240, "4 hr"), (480, "8 hr"), (720, "12 hr"), (1440, "24 hr")]
 
     var body: some View {
         ZStack(alignment: .bottom) {
