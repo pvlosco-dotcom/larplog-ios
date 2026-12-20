@@ -1,0 +1,8 @@
+LARPLOG.xcodeproj/
+build/
+Vendor/
+idevice-src/
+Payload/
+*.ipa
+xcodebuild.log
+.DS_Store

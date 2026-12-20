@@ -1,0 +1,1148 @@
+[
+ {
+  "name": "★ World wonders",
+  "collection": true,
+  "spots": [
+   {
+    "name": "Pyramids of Giza",
+    "kind": "Landmark",
+    "lat": 29.9792,
+    "lon": 31.1342
+   },
+   {
+    "name": "Grand Canyon, South Rim",
+    "kind": "Nature",
+    "lat": 36.0619,
+    "lon": -112.1076
+   },
+   {
+    "name": "Niagara Falls",
+    "kind": "Nature",
+    "lat": 43.079,
+    "lon": -79.075
+   },
+   {
+    "name": "Victoria Falls",
+    "kind": "Nature",
+    "lat": -17.9243,
+    "lon": 25.8572
+   },
+   {
+    "name": "Iguazu Falls",
+    "kind": "Nature",
+    "lat": -25.6953,
+    "lon": -54.4367
+   },
+   {
+    "name": "Angel Falls",
+    "kind": "Nature",
+    "lat": 5.9701,
+    "lon": -62.5362
+   },
+   {
+    "name": "Machu Picchu",
+    "kind": "Landmark",
+    "lat": -13.1631,
+    "lon": -72.545
+   },
+   {
+    "name": "Petra",
+    "kind": "Landmark",
+    "lat": 30.3216,
+    "lon": 35.4513
+   },
+   {
+    "name": "Taj Mahal",
+    "kind": "Landmark",
+    "lat": 27.1751,
+    "lon": 78.0421
+   },
+   {
+    "name": "Great Wall, Mutianyu",
+    "kind": "Landmark",
+    "lat": 40.4319,
+    "lon": 116.5704
+   },
+   {
+    "name": "Christ the Redeemer, Rio",
+    "kind": "Landmark",
+    "lat": -22.9519,
+    "lon": -43.2105
+   },
+   {
+    "name": "Chichén Itzá",
+    "kind": "Landmark",
+    "lat": 20.6843,
+    "lon": -88.5678
+   },
+   {
+    "name": "Stonehenge",
+    "kind": "Landmark",
+    "lat": 51.1789,
+    "lon": -1.8262
+   },
+   {
+    "name": "Santorini, Oia",
+    "kind": "Beach",
+    "lat": 36.4618,
+    "lon": 25.3753
+   },
+   {
+    "name": "Bora Bora",
+    "kind": "Beach",
+    "lat": -16.5004,
+    "lon": -151.7415
+   },
+   {
+    "name": "Maldives, Malé",
+    "kind": "Beach",
+    "lat": 4.1755,
+    "lon": 73.5093
+   },
+   {
+    "name": "Antelope Canyon",
+    "kind": "Nature",
+    "lat": 36.8619,
+    "lon": -111.3743
+   },
+   {
+    "name": "Yosemite Valley",
+    "kind": "Nature",
+    "lat": 37.7459,
+    "lon": -119.5332
+   },
+   {
+    "name": "Plitvice Lakes",
+    "kind": "Nature",
+    "lat": 44.8654,
+    "lon": 15.582
+   },
+   {
+    "name": "Ha Long Bay",
+    "kind": "Nature",
+    "lat": 20.9101,
+    "lon": 107.1839
+   },
+   {
+    "name": "Uluru",
+    "kind": "Nature",
+    "lat": -25.3444,
+    "lon": 131.0369
+   },
+   {
+    "name": "Cappadocia, Göreme",
+    "kind": "Nature",
+    "lat": 38.6431,
+    "lon": 34.8289
+   },
+   {
+    "name": "Matterhorn, Zermatt",
+    "kind": "Nature",
+    "lat": 46.0207,
+    "lon": 7.7491
+   },
+   {
+    "name": "Tromsø, Northern Lights",
+    "kind": "Nature",
+    "lat": 69.6492,
+    "lon": 18.9553
+   },
+   {
+    "name": "Mount Everest Base Camp",
+    "kind": "Nature",
+    "lat": 28.0026,
+    "lon": 86.8528
+   }
+  ]
+ },
+ {
+  "name": "Amsterdam",
+  "collection": false,
+  "spots": [
+   {
+    "name": "De 9 Straatjes",
+    "kind": "Cafe",
+    "lat": 52.37,
+    "lon": 4.884
+   },
+   {
+    "name": "Dam Square",
+    "kind": "Landmark",
+    "lat": 52.3731,
+    "lon": 4.8926
+   },
+   {
+    "name": "Rijksmuseum",
+    "kind": "Landmark",
+    "lat": 52.36,
+    "lon": 4.8852
+   },
+   {
+    "name": "Vondelpark",
+    "kind": "Landmark",
+    "lat": 52.358,
+    "lon": 4.8686
+   },
+   {
+    "name": "Leidseplein",
+    "kind": "Night",
+    "lat": 52.3641,
+    "lon": 4.8828
+   }
+  ]
+ },
+ {
+  "name": "Athens",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Kolonaki",
+    "kind": "Cafe",
+    "lat": 37.978,
+    "lon": 23.743
+   },
+   {
+    "name": "Acropolis",
+    "kind": "Landmark",
+    "lat": 37.9715,
+    "lon": 23.7257
+   },
+   {
+    "name": "Ermou Street",
+    "kind": "Mall",
+    "lat": 37.9765,
+    "lon": 23.73
+   },
+   {
+    "name": "Syntagma Square",
+    "kind": "Landmark",
+    "lat": 37.9755,
+    "lon": 23.7348
+   },
+   {
+    "name": "Monastiraki",
+    "kind": "Night",
+    "lat": 37.976,
+    "lon": 23.7258
+   }
+  ]
+ },
+ {
+  "name": "Barcelona",
+  "collection": false,
+  "spots": [
+   {
+    "name": "La Rambla",
+    "kind": "Cafe",
+    "lat": 41.3809,
+    "lon": 2.1735
+   },
+   {
+    "name": "Sagrada Família",
+    "kind": "Landmark",
+    "lat": 41.4036,
+    "lon": 2.1744
+   },
+   {
+    "name": "Passeig de Gràcia",
+    "kind": "Mall",
+    "lat": 41.3917,
+    "lon": 2.1649
+   },
+   {
+    "name": "Barceloneta Beach",
+    "kind": "Beach",
+    "lat": 41.3784,
+    "lon": 2.1925
+   },
+   {
+    "name": "Park Güell",
+    "kind": "Landmark",
+    "lat": 41.4145,
+    "lon": 2.1527
+   }
+  ]
+ },
+ {
+  "name": "Berlin",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Brandenburg Gate",
+    "kind": "Landmark",
+    "lat": 52.5163,
+    "lon": 13.3777
+   },
+   {
+    "name": "KaDeWe",
+    "kind": "Mall",
+    "lat": 52.5015,
+    "lon": 13.341
+   },
+   {
+    "name": "Hackescher Markt",
+    "kind": "Cafe",
+    "lat": 52.5225,
+    "lon": 13.4023
+   },
+   {
+    "name": "Museum Island",
+    "kind": "Landmark",
+    "lat": 52.5169,
+    "lon": 13.4019
+   },
+   {
+    "name": "East Side Gallery",
+    "kind": "Night",
+    "lat": 52.505,
+    "lon": 13.4397
+   }
+  ]
+ },
+ {
+  "name": "Budapest",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Hungarian Parliament",
+    "kind": "Landmark",
+    "lat": 47.5071,
+    "lon": 19.0456
+   },
+   {
+    "name": "New York Café",
+    "kind": "Cafe",
+    "lat": 47.4985,
+    "lon": 19.0705
+   },
+   {
+    "name": "Andrássy Avenue",
+    "kind": "Mall",
+    "lat": 47.5025,
+    "lon": 19.059
+   },
+   {
+    "name": "Széchenyi Thermal Bath",
+    "kind": "Hotel",
+    "lat": 47.5186,
+    "lon": 19.0819
+   },
+   {
+    "name": "Buda Castle",
+    "kind": "Landmark",
+    "lat": 47.4962,
+    "lon": 19.0396
+   },
+   {
+    "name": "Szimpla Kert",
+    "kind": "Night",
+    "lat": 47.497,
+    "lon": 19.0633
+   }
+  ]
+ },
+ {
+  "name": "Cairo",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Khan el-Khalili",
+    "kind": "Cafe",
+    "lat": 30.0477,
+    "lon": 31.2623
+   },
+   {
+    "name": "Pyramids of Giza",
+    "kind": "Landmark",
+    "lat": 29.9792,
+    "lon": 31.1342
+   },
+   {
+    "name": "Great Sphinx",
+    "kind": "Landmark",
+    "lat": 29.9753,
+    "lon": 31.1376
+   },
+   {
+    "name": "Egyptian Museum",
+    "kind": "Landmark",
+    "lat": 30.0478,
+    "lon": 31.2336
+   },
+   {
+    "name": "Cairo Tower",
+    "kind": "Night",
+    "lat": 30.0459,
+    "lon": 31.2243
+   }
+  ]
+ },
+ {
+  "name": "Dubai",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Burj Khalifa",
+    "kind": "Landmark",
+    "lat": 25.1972,
+    "lon": 55.2744
+   },
+   {
+    "name": "The Dubai Mall",
+    "kind": "Mall",
+    "lat": 25.1985,
+    "lon": 55.2796
+   },
+   {
+    "name": "Arabian Tea House, Al Fahidi",
+    "kind": "Cafe",
+    "lat": 25.2637,
+    "lon": 55.2995
+   },
+   {
+    "name": "DIFC Gate Village",
+    "kind": "Food",
+    "lat": 25.2133,
+    "lon": 55.2817
+   },
+   {
+    "name": "Mall of the Emirates",
+    "kind": "Mall",
+    "lat": 25.1181,
+    "lon": 55.2006
+   },
+   {
+    "name": "Burj Al Arab",
+    "kind": "Hotel",
+    "lat": 25.1412,
+    "lon": 55.1853
+   },
+   {
+    "name": "Atlantis The Palm",
+    "kind": "Hotel",
+    "lat": 25.1304,
+    "lon": 55.1171
+   },
+   {
+    "name": "JBR Beach",
+    "kind": "Beach",
+    "lat": 25.078,
+    "lon": 55.1335
+   },
+   {
+    "name": "Dubai Marina Walk",
+    "kind": "Night",
+    "lat": 25.0805,
+    "lon": 55.1403
+   }
+  ]
+ },
+ {
+  "name": "Frankfurt",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Römerberg",
+    "kind": "Landmark",
+    "lat": 50.1106,
+    "lon": 8.6821
+   },
+   {
+    "name": "Café Hauptwache",
+    "kind": "Cafe",
+    "lat": 50.1139,
+    "lon": 8.6787
+   },
+   {
+    "name": "MyZeil",
+    "kind": "Mall",
+    "lat": 50.1142,
+    "lon": 8.6834
+   },
+   {
+    "name": "Main Tower",
+    "kind": "Landmark",
+    "lat": 50.1125,
+    "lon": 8.672
+   },
+   {
+    "name": "Palmengarten",
+    "kind": "Landmark",
+    "lat": 50.1225,
+    "lon": 8.6575
+   },
+   {
+    "name": "Sachsenhausen",
+    "kind": "Night",
+    "lat": 50.1036,
+    "lon": 8.6869
+   }
+  ]
+ },
+ {
+  "name": "Istanbul",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Bebek",
+    "kind": "Cafe",
+    "lat": 41.077,
+    "lon": 29.0435
+   },
+   {
+    "name": "Hagia Sophia",
+    "kind": "Landmark",
+    "lat": 41.0086,
+    "lon": 28.9802
+   },
+   {
+    "name": "Grand Bazaar",
+    "kind": "Mall",
+    "lat": 41.0107,
+    "lon": 28.9681
+   },
+   {
+    "name": "İstinye Park",
+    "kind": "Mall",
+    "lat": 41.1103,
+    "lon": 29.0327
+   },
+   {
+    "name": "Galata Tower",
+    "kind": "Night",
+    "lat": 41.0256,
+    "lon": 28.9741
+   }
+  ]
+ },
+ {
+  "name": "London",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Big Ben",
+    "kind": "Landmark",
+    "lat": 51.5007,
+    "lon": -0.1246
+   },
+   {
+    "name": "Harrods",
+    "kind": "Mall",
+    "lat": 51.4994,
+    "lon": -0.1632
+   },
+   {
+    "name": "Covent Garden",
+    "kind": "Cafe",
+    "lat": 51.5117,
+    "lon": -0.124
+   },
+   {
+    "name": "Mayfair, Berkeley Square",
+    "kind": "Food",
+    "lat": 51.5099,
+    "lon": -0.146
+   },
+   {
+    "name": "Hyde Park",
+    "kind": "Landmark",
+    "lat": 51.5073,
+    "lon": -0.1657
+   },
+   {
+    "name": "The Shard",
+    "kind": "Night",
+    "lat": 51.5045,
+    "lon": -0.0865
+   }
+  ]
+ },
+ {
+  "name": "Los Angeles",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Rodeo Drive",
+    "kind": "Mall",
+    "lat": 34.0697,
+    "lon": -118.4017
+   },
+   {
+    "name": "Santa Monica Pier",
+    "kind": "Beach",
+    "lat": 34.0094,
+    "lon": -118.4973
+   },
+   {
+    "name": "Griffith Observatory",
+    "kind": "Landmark",
+    "lat": 34.1184,
+    "lon": -118.3004
+   },
+   {
+    "name": "Malibu Pier",
+    "kind": "Beach",
+    "lat": 34.0378,
+    "lon": -118.6773
+   },
+   {
+    "name": "Hollywood Walk of Fame",
+    "kind": "Landmark",
+    "lat": 34.1016,
+    "lon": -118.3267
+   }
+  ]
+ },
+ {
+  "name": "Luxembourg",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Place d'Armes",
+    "kind": "Cafe",
+    "lat": 49.6112,
+    "lon": 6.13
+   },
+   {
+    "name": "Grand Ducal Palace",
+    "kind": "Landmark",
+    "lat": 49.611,
+    "lon": 6.132
+   },
+   {
+    "name": "Grand Rue shopping",
+    "kind": "Mall",
+    "lat": 49.6118,
+    "lon": 6.129
+   },
+   {
+    "name": "Chemin de la Corniche",
+    "kind": "Landmark",
+    "lat": 49.6106,
+    "lon": 6.136
+   },
+   {
+    "name": "Bock Casemates",
+    "kind": "Landmark",
+    "lat": 49.6117,
+    "lon": 6.1367
+   },
+   {
+    "name": "Rives de Clausen",
+    "kind": "Night",
+    "lat": 49.6118,
+    "lon": 6.1448
+   }
+  ]
+ },
+ {
+  "name": "Miami",
+  "collection": false,
+  "spots": [
+   {
+    "name": "South Beach, Ocean Drive",
+    "kind": "Beach",
+    "lat": 25.7814,
+    "lon": -80.13
+   },
+   {
+    "name": "Brickell City Centre",
+    "kind": "Mall",
+    "lat": 25.767,
+    "lon": -80.1936
+   },
+   {
+    "name": "Wynwood Walls",
+    "kind": "Cafe",
+    "lat": 25.801,
+    "lon": -80.1994
+   },
+   {
+    "name": "Bal Harbour Shops",
+    "kind": "Mall",
+    "lat": 25.8883,
+    "lon": -80.125
+   },
+   {
+    "name": "Fontainebleau Miami Beach",
+    "kind": "Hotel",
+    "lat": 25.8177,
+    "lon": -80.1223
+   }
+  ]
+ },
+ {
+  "name": "Milan",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Brera",
+    "kind": "Cafe",
+    "lat": 45.472,
+    "lon": 9.188
+   },
+   {
+    "name": "Duomo di Milano",
+    "kind": "Landmark",
+    "lat": 45.4642,
+    "lon": 9.1916
+   },
+   {
+    "name": "Galleria Vittorio Emanuele II",
+    "kind": "Mall",
+    "lat": 45.4659,
+    "lon": 9.19
+   },
+   {
+    "name": "Via Montenapoleone",
+    "kind": "Mall",
+    "lat": 45.4685,
+    "lon": 9.1955
+   },
+   {
+    "name": "Navigli",
+    "kind": "Night",
+    "lat": 45.452,
+    "lon": 9.176
+   }
+  ]
+ },
+ {
+  "name": "Monaco",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Casino de Monte-Carlo",
+    "kind": "Night",
+    "lat": 43.7395,
+    "lon": 7.4279
+   },
+   {
+    "name": "Hôtel de Paris",
+    "kind": "Hotel",
+    "lat": 43.7392,
+    "lon": 7.4275
+   },
+   {
+    "name": "Port Hercule",
+    "kind": "Landmark",
+    "lat": 43.7347,
+    "lon": 7.4206
+   },
+   {
+    "name": "Larvotto Beach",
+    "kind": "Beach",
+    "lat": 43.745,
+    "lon": 7.435
+   }
+  ]
+ },
+ {
+  "name": "Moscow",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Red Square",
+    "kind": "Landmark",
+    "lat": 55.7539,
+    "lon": 37.6208
+   },
+   {
+    "name": "GUM",
+    "kind": "Mall",
+    "lat": 55.7547,
+    "lon": 37.6215
+   },
+   {
+    "name": "Patriarch's Ponds",
+    "kind": "Cafe",
+    "lat": 55.7637,
+    "lon": 37.5929
+   },
+   {
+    "name": "Bolshoi Theatre",
+    "kind": "Landmark",
+    "lat": 55.7601,
+    "lon": 37.6186
+   },
+   {
+    "name": "Gorky Park",
+    "kind": "Landmark",
+    "lat": 55.7298,
+    "lon": 37.603
+   },
+   {
+    "name": "Moscow City towers",
+    "kind": "Night",
+    "lat": 55.7494,
+    "lon": 37.5398
+   }
+  ]
+ },
+ {
+  "name": "Munich",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Marienplatz",
+    "kind": "Cafe",
+    "lat": 48.1374,
+    "lon": 11.5755
+   },
+   {
+    "name": "Maximilianstraße",
+    "kind": "Mall",
+    "lat": 48.1393,
+    "lon": 11.583
+   },
+   {
+    "name": "English Garden",
+    "kind": "Landmark",
+    "lat": 48.1642,
+    "lon": 11.6056
+   },
+   {
+    "name": "Hofbräuhaus",
+    "kind": "Night",
+    "lat": 48.1376,
+    "lon": 11.5799
+   }
+  ]
+ },
+ {
+  "name": "Mykonos",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Little Venice",
+    "kind": "Cafe",
+    "lat": 37.4459,
+    "lon": 25.326
+   },
+   {
+    "name": "Mykonos Windmills",
+    "kind": "Landmark",
+    "lat": 37.4446,
+    "lon": 25.3283
+   },
+   {
+    "name": "Psarou Beach",
+    "kind": "Beach",
+    "lat": 37.4202,
+    "lon": 25.3426
+   },
+   {
+    "name": "Paradise Beach",
+    "kind": "Night",
+    "lat": 37.4118,
+    "lon": 25.3546
+   }
+  ]
+ },
+ {
+  "name": "New York",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Times Square",
+    "kind": "Landmark",
+    "lat": 40.758,
+    "lon": -73.9855
+   },
+   {
+    "name": "Central Park, Bethesda Terrace",
+    "kind": "Landmark",
+    "lat": 40.774,
+    "lon": -73.9708
+   },
+   {
+    "name": "Fifth Avenue shopping",
+    "kind": "Mall",
+    "lat": 40.7627,
+    "lon": -73.9739
+   },
+   {
+    "name": "The Plaza Hotel",
+    "kind": "Hotel",
+    "lat": 40.7646,
+    "lon": -73.9743
+   },
+   {
+    "name": "SoHo, Prince Street",
+    "kind": "Cafe",
+    "lat": 40.7246,
+    "lon": -73.9985
+   },
+   {
+    "name": "Brooklyn Bridge",
+    "kind": "Landmark",
+    "lat": 40.7061,
+    "lon": -73.9969
+   }
+  ]
+ },
+ {
+  "name": "Paris",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Eiffel Tower",
+    "kind": "Landmark",
+    "lat": 48.8584,
+    "lon": 2.2945
+   },
+   {
+    "name": "Café de Flore",
+    "kind": "Cafe",
+    "lat": 48.8541,
+    "lon": 2.3326
+   },
+   {
+    "name": "Louvre",
+    "kind": "Landmark",
+    "lat": 48.8606,
+    "lon": 2.3376
+   },
+   {
+    "name": "Galeries Lafayette",
+    "kind": "Mall",
+    "lat": 48.8738,
+    "lon": 2.332
+   },
+   {
+    "name": "Arc de Triomphe",
+    "kind": "Landmark",
+    "lat": 48.8738,
+    "lon": 2.295
+   },
+   {
+    "name": "Ritz Paris, Place Vendôme",
+    "kind": "Hotel",
+    "lat": 48.8681,
+    "lon": 2.329
+   }
+  ]
+ },
+ {
+  "name": "Prague",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Old Town Square",
+    "kind": "Landmark",
+    "lat": 50.0875,
+    "lon": 14.4213
+   },
+   {
+    "name": "Café Louvre",
+    "kind": "Cafe",
+    "lat": 50.0818,
+    "lon": 14.4182
+   },
+   {
+    "name": "Palladium",
+    "kind": "Mall",
+    "lat": 50.089,
+    "lon": 14.429
+   },
+   {
+    "name": "Charles Bridge",
+    "kind": "Landmark",
+    "lat": 50.0865,
+    "lon": 14.4114
+   },
+   {
+    "name": "Prague Castle",
+    "kind": "Landmark",
+    "lat": 50.0909,
+    "lon": 14.4005
+   },
+   {
+    "name": "Wenceslas Square",
+    "kind": "Night",
+    "lat": 50.0813,
+    "lon": 14.428
+   }
+  ]
+ },
+ {
+  "name": "Rome",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Pantheon",
+    "kind": "Cafe",
+    "lat": 41.8986,
+    "lon": 12.4769
+   },
+   {
+    "name": "Colosseum",
+    "kind": "Landmark",
+    "lat": 41.8902,
+    "lon": 12.4922
+   },
+   {
+    "name": "Via Condotti",
+    "kind": "Mall",
+    "lat": 41.9054,
+    "lon": 12.481
+   },
+   {
+    "name": "Trevi Fountain",
+    "kind": "Landmark",
+    "lat": 41.9009,
+    "lon": 12.4833
+   },
+   {
+    "name": "Trastevere",
+    "kind": "Food",
+    "lat": 41.8897,
+    "lon": 12.4697
+   }
+  ]
+ },
+ {
+  "name": "Thessaloniki",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Aristotelous Square",
+    "kind": "Cafe",
+    "lat": 40.6328,
+    "lon": 22.941
+   },
+   {
+    "name": "White Tower",
+    "kind": "Landmark",
+    "lat": 40.6264,
+    "lon": 22.9484
+   },
+   {
+    "name": "Tsimiski Street shopping",
+    "kind": "Mall",
+    "lat": 40.6309,
+    "lon": 22.9437
+   },
+   {
+    "name": "Rotunda",
+    "kind": "Landmark",
+    "lat": 40.6333,
+    "lon": 22.9529
+   },
+   {
+    "name": "Nea Paralia waterfront",
+    "kind": "Beach",
+    "lat": 40.62,
+    "lon": 22.956
+   },
+   {
+    "name": "Ladadika",
+    "kind": "Night",
+    "lat": 40.6365,
+    "lon": 22.9378
+   }
+  ]
+ },
+ {
+  "name": "Tokyo",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Shibuya Crossing",
+    "kind": "Landmark",
+    "lat": 35.6595,
+    "lon": 139.7005
+   },
+   {
+    "name": "Omotesando Hills",
+    "kind": "Mall",
+    "lat": 35.6672,
+    "lon": 139.7085
+   },
+   {
+    "name": "Ginza",
+    "kind": "Mall",
+    "lat": 35.6717,
+    "lon": 139.765
+   },
+   {
+    "name": "Tokyo Tower",
+    "kind": "Landmark",
+    "lat": 35.6586,
+    "lon": 139.7454
+   },
+   {
+    "name": "Roppongi Hills",
+    "kind": "Night",
+    "lat": 35.6604,
+    "lon": 139.7292
+   }
+  ]
+ },
+ {
+  "name": "Vienna",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Café Central",
+    "kind": "Cafe",
+    "lat": 48.2104,
+    "lon": 16.3655
+   },
+   {
+    "name": "St. Stephen's Cathedral",
+    "kind": "Landmark",
+    "lat": 48.2085,
+    "lon": 16.3731
+   },
+   {
+    "name": "Kärntner Straße",
+    "kind": "Mall",
+    "lat": 48.204,
+    "lon": 16.371
+   },
+   {
+    "name": "Schönbrunn Palace",
+    "kind": "Landmark",
+    "lat": 48.1845,
+    "lon": 16.3122
+   },
+   {
+    "name": "Prater",
+    "kind": "Night",
+    "lat": 48.2166,
+    "lon": 16.3958
+   }
+  ]
+ },
+ {
+  "name": "Zurich",
+  "collection": false,
+  "spots": [
+   {
+    "name": "Grossmünster",
+    "kind": "Cafe",
+    "lat": 47.37,
+    "lon": 8.544
+   },
+   {
+    "name": "Bahnhofstrasse",
+    "kind": "Mall",
+    "lat": 47.3717,
+    "lon": 8.539
+   },
+   {
+    "name": "Bürkliplatz, Lake Zurich",
+    "kind": "Beach",
+    "lat": 47.3665,
+    "lon": 8.541
+   },
+   {
+    "name": "Baur au Lac",
+    "kind": "Hotel",
+    "lat": 47.3672,
+    "lon": 8.5389
+   }
+  ]
+ }
+]

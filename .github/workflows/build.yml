@@ -1,0 +1,84 @@
+name: Build iPhone app
+
+# Builds an unsigned LARPLOG.ipa. SideStore signs it with the user's own Apple ID when installing.
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  # idevice (MIT) by Jackson Coxson: https://github.com/jkcoxson/idevice. Pinned on purpose.
+  IDEVICE_REPO: https://github.com/jkcoxson/idevice.git
+  IDEVICE_COMMIT: 49e95846aede47a819177fcd51fcfbf92f1087a1
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch idevice
+        run: |
+          git init idevice-src
+          cd idevice-src
+          git remote add origin "$IDEVICE_REPO"
+          git fetch --depth 1 origin "$IDEVICE_COMMIT"
+          git checkout FETCH_HEAD
+
+      - name: Cache Rust build
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            idevice-src/target
+          key: idevice-${{ env.IDEVICE_COMMIT }}-ios-v1
+
+      - name: Build idevice for iPhone
+        working-directory: idevice-src/ffi
+        run: |
+          rustup target add aarch64-apple-ios
+          export BINDGEN_EXTRA_CLANG_ARGS="--sysroot=$(xcrun --sdk iphoneos --show-sdk-path)"
+          export IPHONEOS_DEPLOYMENT_TARGET=17.0
+          cargo build --release --target aarch64-apple-ios
+          mkdir -p "$GITHUB_WORKSPACE/Vendor/idevice/include" "$GITHUB_WORKSPACE/Vendor/idevice/lib"
+          cp idevice.h "$GITHUB_WORKSPACE/Vendor/idevice/include/"
+          cp ../target/aarch64-apple-ios/release/libidevice_ffi.a "$GITHUB_WORKSPACE/Vendor/idevice/lib/"
+          cp ../LICENSE.txt "$GITHUB_WORKSPACE/Vendor/idevice/LICENSE.txt"
+
+      - name: Generate Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Build app
+        run: |
+          xcodebuild -project LARPLOG.xcodeproj -scheme LARPLOG -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build > xcodebuild.log 2>&1 || { grep -E "error:" xcodebuild.log | head -60; tail -60 xcodebuild.log; exit 1; }
+          grep -E "BUILD SUCCEEDED" xcodebuild.log
+
+      - name: Package IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/LARPLOG.app Payload/
+          zip -qry LARPLOG.ipa Payload
+          ls -la LARPLOG.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LARPLOG-ipa
+          path: LARPLOG.ipa
+
+      - name: Attach to release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" LARPLOG.ipa --title "LARPLOG $GITHUB_REF_NAME" --notes "Install with SideStore. See SETUP.md." || gh release upload "$GITHUB_REF_NAME" LARPLOG.ipa --clobber
